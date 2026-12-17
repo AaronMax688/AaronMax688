@@ -16,12 +16,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats.svg" />
-    <img height="180" alt="AaronMax688's GitHub Stats" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats.svg" />
+    <img width="54%" alt="AaronMax688's GitHub Stats" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
-    <img height="180" alt="AaronMax688's Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
+    <img width="42%" alt="AaronMax688's Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
   </picture>
 </p>
 
