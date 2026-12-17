@@ -14,6 +14,8 @@
 - 💬 Feel free to reach out to me for advice on product commercialization and marketing.
 - 📫 Contact: aaronmx[at]foxmail.com
 
+### 📊 GitHub Stats
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats-dark.svg" />
@@ -26,6 +28,9 @@
     <img width="42%" alt="AaronMax688's Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
   </picture>
 </p>
+
+### 🐍 Contribution Snake
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/github-snake-dark.svg" />
