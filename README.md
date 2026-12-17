@@ -8,14 +8,11 @@
 - 👯 我希望在宣传、技术服务、产品服务方面合作。
 - 💬 欢迎向我咨询有关产品的商业化与宣传。
 - 📫 联系方式：aaronmx[at]foxmail.com
-- 🔭 I am currently developing several AI-native software products and building my own AI-native company to 
-      provide services and products to the market.
+- 🔭 I am currently developing several AI-native software products and building my own AI-native company to provide services and products to the market.
 - 🌱 I am currently learning about product development, entrepreneurship, and management.
 - 👯 I am open to collaborations in marketing, technical services, and product services.
 - 💬 Feel free to reach out to me for advice on product commercialization and marketing.
 - 📫 Contact: aaronmx[at]foxmail.com
-
-### 📊 GitHub Stats
 
 <p align="center">
   <picture>
@@ -29,9 +26,6 @@
     <img width="42%" alt="AaronMax688's Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
   </picture>
 </p>
-
-### 🐍 Contribution Snake
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/github-snake-dark.svg" />
