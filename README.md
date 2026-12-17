@@ -2,8 +2,7 @@
   <img src="./assets/banner.jpg" width="100%" alt="Profile Banner" />
 </p>
 
-## Hi there 👋
-## 我是AaronMax 🤗
+## Hi there 👋 ，我是AaronMax 🤗
 - 🔭 我目前正在开发几款AI原生软件，组建自己的AI原生企业，为市场提供服务与产品。
 - 🌱 我目前正在学习产品开发、创业与管理。
 - 👯 我希望在宣传、技术服务、产品服务方面合作。
