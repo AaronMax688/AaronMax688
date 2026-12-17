@@ -1,12 +1,14 @@
 ## Hi there 👋
-
-<!-- 个人简介可按需取消注释并填写
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
--->
+- 🔭 我目前正在开发几款AI原生软件，组建自己的AI原生企业，为市场提供服务与产品。
+- 🌱 我目前正在学习产品开发、创业与管理。
+- 👯 我希望在宣传、技术服务、产品服务方面合作。
+- 💬 欢迎向我咨询有关产品的商业化与宣传。
+- 📫 联系方式：aaronmx@foxmail.com
+- 🔭 I am currently developing several AI-native software products and building my own AI-native company to provide services and products to the market.
+- 🌱 I am currently learning about product development, entrepreneurship, and management.
+- 👯 I am open to collaborations in marketing, technical services, and product services.
+- 💬 Feel free to reach out to me for advice on product commercialization and marketing.
+- 📫 Contact: aaronmx@foxmail.com
 
 ### 📊 GitHub Stats
 
