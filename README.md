@@ -18,14 +18,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats.svg" />
-    <img width="49%" alt="AaronMax688's GitHub Stats" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/stats.svg" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
-    <img width="49%" alt="AaronMax688's Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/top-langs.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/profile-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/profile-card.svg" />
+    <img width="100%" alt="AaronMax688's GitHub Stats and Top Languages" src="https://raw.githubusercontent.com/AaronMax688/AaronMax688/output/profile-card.svg" />
   </picture>
 </p>
 

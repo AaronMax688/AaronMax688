@@ -22,8 +22,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - name: Prepare output directory
-        run: mkdir -p dist
+      - name: Prepare output directories
+        run: mkdir -p dist tmp
 
       - name: Generate GitHub Contribution Snake (Light & Dark)
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
@@ -40,7 +40,7 @@ jobs:
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=450&theme=default
-          path: dist/stats.svg
+          path: tmp/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -48,8 +48,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=450&theme=github_dark
-          path: dist/stats-dark.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&card_width=450&theme=github_dark&border_color=30363d
+          path: tmp/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -57,8 +57,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=438&theme=default
-          path: dist/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=450&theme=default
+          path: tmp/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -66,16 +66,21 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=438&theme=github_dark
-          path: dist/top-langs-dark.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=450&theme=github_dark&border_color=30363d
+          path: tmp/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+
+      - name: Merge Stats and Top Languages into Unified Card (Light & Dark)
+        run: |
+          node scripts/merge-cards.mjs tmp/stats.svg tmp/top-langs.svg dist/profile-card.svg
+          node scripts/merge-cards.mjs tmp/stats-dark.svg tmp/top-langs-dark.svg dist/profile-card-dark.svg
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore: update profile snake and stats cards [skip ci]"
+          commit_message: "chore: update profile snake and unified stats card [skip ci]"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
