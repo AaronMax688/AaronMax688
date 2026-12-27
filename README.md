@@ -18,13 +18,7 @@
 - 💬 Feel free to reach out to me for advice on product commercialization and marketing.
 - 📫 Contact: aaronmx[at]foxmail.com
 
-<p>
-  <a href="https://www.douyin.com/user/MS4wLjABAAAAk5Q4hhKSuZf8gJ_33Jpg5Uwv9cRQ-hBR9T9qL8BHDj3daPq1ScSIoYnK1r56Rua7"><img src="./assets/badges/douyin.svg" height="26" alt="抖音" /></a>
-  &nbsp;
-  <a href="https://space.bilibili.com/3747586368342331"><img src="./assets/badges/bilibili.svg" height="26" alt="哔哩哔哩" /></a>
-  &nbsp;
-  <a href="https://x.com/AaronMax688"><img src="./assets/badges/x.svg" height="26" alt="X @AaronMax688" /></a>
-</p>
+<p>&emsp;<a href="https://www.douyin.com/user/MS4wLjABAAAAk5Q4hhKSuZf8gJ_33Jpg5Uwv9cRQ-hBR9T9qL8BHDj3daPq1ScSIoYnK1r56Rua7"><img src="./assets/badges/douyin.svg" height="26" alt="抖音" /></a>&nbsp;&nbsp;<a href="https://space.bilibili.com/3747586368342331"><img src="./assets/badges/bilibili.svg" height="26" alt="哔哩哔哩" /></a>&nbsp;&nbsp;<a href="https://x.com/AaronMax688"><img src="./assets/badges/x.svg" height="26" alt="X @AaronMax688" /></a></p>
 
 ### 📊 GitHub Stats
 
